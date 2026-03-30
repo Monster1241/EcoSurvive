@@ -2640,3 +2640,298 @@ Received Import Request.
 Start importing Assets/Scripts/PlayerMovement.cs using Guid(78e8062e09e7a4d3290d164a5ec8aa49) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '9898b4baa242a60748dbc4592ff2a9ed') in 0.0153685 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c9cce52d5ae1628710ac017f5e9a8283 DependenciesID=e7d54255dfb16b65092670266bac86e1 StaticDependenciesID=2c5b04931e893fbad4fb51cfb74be86c 
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
 
+========================================================================
+Received Import Request.
+  Time since last request: 3523.946503 seconds.
+  path: Assets/Sprites/PNG Sequences/Hurt/0_Forest_Ranger_Hurt_000.png
+  importAddress: Guid(3c015eeced66f42b9a15f25203021e80) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/PNG Sequences/Hurt/0_Forest_Ranger_Hurt_000.png using Guid(3c015eeced66f42b9a15f25203021e80) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '47880cfd8f3ec32c29c9a32bee6a20af') in 0.462632166 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8374c66c78f4da70a07946161d0b9137 DependenciesID=ad1d9e4f4ccd114d4068c937c30e3e62 StaticDependenciesID=c35eeda50b853ec88522085df4cb9821 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000091 seconds.
+  path: Assets/Sprites/PNG Sequences/Hurt/0_Forest_Ranger_Hurt_011.png
+  importAddress: Guid(6bbff535a06404b659a968234f8e6f70) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/PNG Sequences/Hurt/0_Forest_Ranger_Hurt_011.png using Guid(6bbff535a06404b659a968234f8e6f70) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '4c0765192d94a99cfcaf473dc5b911ee') in 0.018714042 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7edf981fe2aa73a85f7eb65c4717f242 DependenciesID=d0aae026d25dff5fbc22824b05f52dbd StaticDependenciesID=6cd40ca225ccd9dea90c893e17baf336 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000131 seconds.
+  path: Assets/Sprites/PNG Sequences/Hurt/0_Forest_Ranger_Hurt_002.png
+  importAddress: Guid(7c99f0ab3a0eb4c3b8b083926205bf67) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/PNG Sequences/Hurt/0_Forest_Ranger_Hurt_002.png using Guid(7c99f0ab3a0eb4c3b8b083926205bf67) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'a93314a1f795b373d7bf435025e34f9b') in 0.008226458 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6837a299dce816e417a44752d8d07320 DependenciesID=29dd383613d0f3d20ed3698eaa3f326e StaticDependenciesID=819ebc888373a92670018ae73cdfa8d1 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000053 seconds.
+  path: Assets/Sprites/PNG Sequences/Hurt/0_Forest_Ranger_Hurt_004.png
+  importAddress: Guid(1dd670be39578451d97bf9e66677f085) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/PNG Sequences/Hurt/0_Forest_Ranger_Hurt_004.png using Guid(1dd670be39578451d97bf9e66677f085) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'f9f741bd7b1395ca7ab9ec54bcd5524a') in 0.0107075 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e8b83d394218d672e82e28c42c06a158 DependenciesID=7a96b67a3e213dd3006f2e63be397ac5 StaticDependenciesID=3db2c64b1546bbcc84b5d3541c188682 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000051 seconds.
+  path: Assets/Sprites/PNG Sequences/Hurt/0_Forest_Ranger_Hurt_008.png
+  importAddress: Guid(c699827806da94852aa3502403cd6b21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/PNG Sequences/Hurt/0_Forest_Ranger_Hurt_008.png using Guid(c699827806da94852aa3502403cd6b21) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '8d392d76af3db93bd87859f2a502f317') in 0.008813042 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5f8ae3687216e74847b02fde09dcc091 DependenciesID=cee4770a32da273a79c58efeb3aed34c StaticDependenciesID=d9e05d8a948a653a44741f621b5a18db 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000055 seconds.
+  path: Assets/Sprites/PNG Sequences/Hurt/0_Forest_Ranger_Hurt_009.png
+  importAddress: Guid(5930bcd0905c14c9a835346f11cdc053) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/PNG Sequences/Hurt/0_Forest_Ranger_Hurt_009.png using Guid(5930bcd0905c14c9a835346f11cdc053) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '08de3d1e54fd6f6a88cd9f0cce836643') in 0.008519209 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a36512ee2bcb1f722ba7136597704aad DependenciesID=c8d4282a24bc3ef56f3b521064fe7cb3 StaticDependenciesID=821b35054f36c599c07f998525b62ff0 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000100 seconds.
+  path: Assets/Sprites/PNG Sequences/Hurt/0_Forest_Ranger_Hurt_003.png
+  importAddress: Guid(1cd3c01f7eee04498b98d61d4c7f6378) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/PNG Sequences/Hurt/0_Forest_Ranger_Hurt_003.png using Guid(1cd3c01f7eee04498b98d61d4c7f6378) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'f27458b0984289c581205701c96ee31b') in 0.00855625 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=01525091c504568eafb2a31348bde658 DependenciesID=973dd05d90b649e9be2c81948d861aad StaticDependenciesID=0163fde05f43d6dd6f9ad90767eddc90 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 10.775455 seconds.
+  path: Assets/Sprites/PNG Sequences/Falling Down/0_Forest_Ranger_Falling Down_000.png
+  importAddress: Guid(fd13786c7a8604b55ad1dab5482a3d2e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/PNG Sequences/Falling Down/0_Forest_Ranger_Falling Down_000.png using Guid(fd13786c7a8604b55ad1dab5482a3d2e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '87b3d7d45591060c147f9894d0e115b9') in 0.01822575 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ee4a1b113d064532b2f3e673eb5444aa DependenciesID=1cd0a76577e3653f639ff82fc8b61b55 StaticDependenciesID=49f65a6812366100971cf743e918bb7c 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000053 seconds.
+  path: Assets/Sprites/PNG Sequences/Falling Down/0_Forest_Ranger_Falling Down_002.png
+  importAddress: Guid(acd4a1445995e44508d373406f869292) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/PNG Sequences/Falling Down/0_Forest_Ranger_Falling Down_002.png using Guid(acd4a1445995e44508d373406f869292) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '72098ba680b585629e35c20f627700be') in 0.009765583 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a452badc4850f02c69c68f024130edd1 DependenciesID=540bb13de0fcc433052ee69c61d668f0 StaticDependenciesID=7be5c0f8ed5f90d227db66c0e974f83d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Sprites/PNG Sequences/Falling Down/0_Forest_Ranger_Falling Down_004.png
+  importAddress: Guid(ec3cc8f7518b242d9a11bd0f5b5d2253) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/PNG Sequences/Falling Down/0_Forest_Ranger_Falling Down_004.png using Guid(ec3cc8f7518b242d9a11bd0f5b5d2253) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '46e7e7aca8b91dbe958e18e143d9a40c') in 0.008449458 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ad972ab982e0d2a755dad591edac29a2 DependenciesID=6421c3fed531c54ad129773e41905c3e StaticDependenciesID=0351348d6f408f0d3d752cf739ad15b6 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 228.585420 seconds.
+  path: Assets/Sprites/PNG Sequences/Jump Start/0_Forest_Ranger_Jump Start_000.png
+  importAddress: Guid(88b7fcec8a68a435684119c17f1c9896) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/PNG Sequences/Jump Start/0_Forest_Ranger_Jump Start_000.png using Guid(88b7fcec8a68a435684119c17f1c9896) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'f75851cdd4bd2b0627fe1359fc56d3c6') in 0.055618208 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3ce6d4e83e9e7c321963a2aecaa33ea2 DependenciesID=3221ead65224e3673ec5fdf02327ac20 StaticDependenciesID=1ed4f55236f88a9c0ddbed6fd3f1be68 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000098 seconds.
+  path: Assets/Sprites/PNG Sequences/Jump Start/0_Forest_Ranger_Jump Start_002.png
+  importAddress: Guid(22dc39d62e52843ea933fdc7c1e69f68) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/PNG Sequences/Jump Start/0_Forest_Ranger_Jump Start_002.png using Guid(22dc39d62e52843ea933fdc7c1e69f68) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'a4717718668cd218bef5bd19d1ed7d72') in 0.009750667 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7413fd374927d39d2f41765c2bfa1e45 DependenciesID=0a21d997804fcb57b1891e000e5dd865 StaticDependenciesID=9833fbe8fb56ce9a7e7239470e130839 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000057 seconds.
+  path: Assets/Sprites/PNG Sequences/Jump Start/0_Forest_Ranger_Jump Start_004.png
+  importAddress: Guid(efd9003b79b084c608cff91f0ffe5db4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/PNG Sequences/Jump Start/0_Forest_Ranger_Jump Start_004.png using Guid(efd9003b79b084c608cff91f0ffe5db4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'dac3326f7ee71c5f89d8a66266f6565f') in 0.009642709 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=70dc7eddf5cabe435efc6a823c81d861 DependenciesID=feeb716694165667755ce78293164f34 StaticDependenciesID=660fb1ea9b5879eb85c66c0156c5b47b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.508130 seconds.
+  path: Assets/Sprites/PNG Sequences/Jump Loop/0_Forest_Ranger_Jump Loop_000.png
+  importAddress: Guid(e9d2fcc3524fc42e89ca6523b0e765b5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/PNG Sequences/Jump Loop/0_Forest_Ranger_Jump Loop_000.png using Guid(e9d2fcc3524fc42e89ca6523b0e765b5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '7001f5653439e85f18bd6f7f803738fc') in 0.012817334 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3b77a6ebffb73b4028080c6bdebe806c DependenciesID=d65fdb3352cd66e56fb2ba6cee297ddd StaticDependenciesID=674a2b00a5e1bb684d3b595dcc08a776 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000117 seconds.
+  path: Assets/Sprites/PNG Sequences/Jump Loop/0_Forest_Ranger_Jump Loop_002.png
+  importAddress: Guid(956af79ee8121493fadbda4af7d290cd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/PNG Sequences/Jump Loop/0_Forest_Ranger_Jump Loop_002.png using Guid(956af79ee8121493fadbda4af7d290cd) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '524257ac59b00da9e80880020c7ef015') in 0.01110675 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5e29ae6d9d22b2f9ffd0adf5bde95c92 DependenciesID=1a62de381209c3219dd0d16309ca33da StaticDependenciesID=1ef2e8a22868c7af533b5ec456a56508 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Sprites/PNG Sequences/Jump Loop/0_Forest_Ranger_Jump Loop_004.png
+  importAddress: Guid(d931f0b1261e24a8d92909ecde830893) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprites/PNG Sequences/Jump Loop/0_Forest_Ranger_Jump Loop_004.png using Guid(d931f0b1261e24a8d92909ecde830893) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'c871d73b069fa28660eb5adbd0ae8aaa') in 0.013278917 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6672e1cc3292bf9f33256fbfc211c859 DependenciesID=7a4ef5c630982b948548e9418d47b386 StaticDependenciesID=f5673bbe9586d0e5f5f5608068c51705 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+Thread 0x16f5a7000 may have been prematurely finalized
+Assembly Assembly-CSharp-Editor-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-Editor-firstpass.dll not valid. Loading of assembly skipped.
+Assembly Assembly-CSharp-Editor.dll at Library/ScriptAssemblies/Assembly-CSharp-Editor.dll not valid. Loading of assembly skipped.
+Assembly Assembly-CSharp-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-firstpass.dll not valid. Loading of assembly skipped.
+Assembly DocCodeExamples.dll at Library/ScriptAssemblies/DocCodeExamples.dll not valid. Loading of assembly skipped.
+Assembly TestNewCustomAssembly.dll at Library/ScriptAssemblies/TestNewCustomAssembly.dll not valid. Loading of assembly skipped.
+Assembly Unity.2D.Animation.EditorTests.dll at Library/ScriptAssemblies/Unity.2D.Animation.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.2D.Aseprite.EditorTests.dll at Library/ScriptAssemblies/Unity.2D.Aseprite.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.2D.Common.EditorTests.dll at Library/ScriptAssemblies/Unity.2D.Common.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.2D.Psdimporter.EditorTests.dll at Library/ScriptAssemblies/Unity.2D.Psdimporter.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.2D.Sprite.Package.EditorTests.dll at Library/ScriptAssemblies/Unity.2D.Sprite.Package.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.2D.SpriteShape.EditorTests.dll at Library/ScriptAssemblies/Unity.2D.SpriteShape.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.2D.Tilemap.Package.EditorTests.dll at Library/ScriptAssemblies/Unity.2D.Tilemap.Package.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.BurstCompatibilityGen.dll at Library/ScriptAssemblies/Unity.Collections.BurstCompatibilityGen.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.DocCodeSamples.dll at Library/ScriptAssemblies/Unity.Collections.DocCodeSamples.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.PerformanceTests.dll at Library/ScriptAssemblies/Unity.Collections.PerformanceTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.Tests.dll at Library/ScriptAssemblies/Unity.Collections.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.Tests.Playmode.dll at Library/ScriptAssemblies/Unity.Collections.Tests.Playmode.dll not valid. Loading of assembly skipped.
+Assembly Unity.InputSystem.IntegrationTests.dll at Library/ScriptAssemblies/Unity.InputSystem.IntegrationTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Mathematics.Tests.dll at Library/ScriptAssemblies/Unity.Mathematics.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Multiplayer.Center.Editor.Tests.dll at Library/ScriptAssemblies/Unity.Multiplayer.Center.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Multiplayer.Center.Tests.dll at Library/ScriptAssemblies/Unity.Multiplayer.Center.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Nuget.Mono-Cecil.dll at Library/ScriptAssemblies/Unity.Nuget.Mono-Cecil.dll not valid. Loading of assembly skipped.
+Assembly Unity.PathTracing.Editor.Tests.dll at Library/ScriptAssemblies/Unity.PathTracing.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.PathTracing.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.PathTracing.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Core.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Core.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Core.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Core.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Universal.Config.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Config.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Universal.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Universal.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Searcher.EditorTests.dll at Library/ScriptAssemblies/Unity.Searcher.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.ShaderGraph.Editor.Tests.dll at Library/ScriptAssemblies/Unity.ShaderGraph.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.TextMeshPro.Editor.Tests.dll at Library/ScriptAssemblies/Unity.TextMeshPro.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.TextMeshPro.Tests.dll at Library/ScriptAssemblies/Unity.TextMeshPro.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.UnifiedRayTracing.Editor.Tests.dll at Library/ScriptAssemblies/Unity.UnifiedRayTracing.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly UnityEditor.UI.Common.Tests.dll at Library/ScriptAssemblies/UnityEditor.UI.Common.Tests.dll not valid. Loading of assembly skipped.
+Assembly UnityEditor.UI.EditorTests.dll at Library/ScriptAssemblies/UnityEditor.UI.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly UnityEngine.UI.Tests.dll at Library/ScriptAssemblies/UnityEngine.UI.Tests.dll not valid. Loading of assembly skipped.
+Native extension for iOS target not found
+Native extension for OSXStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.031 seconds
+Domain Reload Profiling: 3444ms
+	BeginReloadAssembly (1231ms)
+		DisableScriptedObjects (75ms)
+		CreateAndSetChildDomain (165ms)
+	RebuildCommonClasses (72ms)
+	RebuildNativeTypeToScriptingClass (21ms)
+	initialDomainReloadingComplete (279ms)
+	LoadAllAssembliesAndSetupDomain (808ms)
+		LoadAssemblies (1346ms)
+		AnalyzeDomain (265ms)
+			TypeCache.Refresh (48ms)
+			BuildScriptInfoCaches (203ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (1032ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (378ms)
+			BeforeProcessingInitializeOnLoad (156ms)
+			ProcessInitializeOnLoadAttributes (262ms)
+			ProcessInitializeOnLoadMethodAttributes (65ms)
+		AwakeInstancesAfterBackupRestoration (10ms)
+WARNING: Shader Unsupported: 'Universal Render Pipeline/VR/SpatialMapping/Wireframe' - All subshaders removed
+WARNING: Shader Did you use #pragma only_renderers and omit this platform?
+WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 26 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7015 unused Assets / (4.3 MB). Loaded Objects now: 7892.
+Memory consumption went from 183.2 MB to 178.8 MB.
+Total: 9.531000 ms (FindLiveObjects: 0.955417 ms CreateObjectMapping: 0.826958 ms MarkObjects: 5.932458 ms  DeleteObjects: 1.815167 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+Thread 0x16efbb000 may have been prematurely finalized
+Assembly Assembly-CSharp-Editor-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-Editor-firstpass.dll not valid. Loading of assembly skipped.
+Assembly Assembly-CSharp-Editor.dll at Library/ScriptAssemblies/Assembly-CSharp-Editor.dll not valid. Loading of assembly skipped.
+Assembly Assembly-CSharp-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-firstpass.dll not valid. Loading of assembly skipped.
+Assembly DocCodeExamples.dll at Library/ScriptAssemblies/DocCodeExamples.dll not valid. Loading of assembly skipped.
+Assembly TestNewCustomAssembly.dll at Library/ScriptAssemblies/TestNewCustomAssembly.dll not valid. Loading of assembly skipped.
+Assembly Unity.2D.Animation.EditorTests.dll at Library/ScriptAssemblies/Unity.2D.Animation.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.2D.Aseprite.EditorTests.dll at Library/ScriptAssemblies/Unity.2D.Aseprite.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.2D.Common.EditorTests.dll at Library/ScriptAssemblies/Unity.2D.Common.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.2D.Psdimporter.EditorTests.dll at Library/ScriptAssemblies/Unity.2D.Psdimporter.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.2D.Sprite.Package.EditorTests.dll at Library/ScriptAssemblies/Unity.2D.Sprite.Package.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.2D.SpriteShape.EditorTests.dll at Library/ScriptAssemblies/Unity.2D.SpriteShape.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.2D.Tilemap.Package.EditorTests.dll at Library/ScriptAssemblies/Unity.2D.Tilemap.Package.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.BurstCompatibilityGen.dll at Library/ScriptAssemblies/Unity.Collections.BurstCompatibilityGen.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.DocCodeSamples.dll at Library/ScriptAssemblies/Unity.Collections.DocCodeSamples.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.PerformanceTests.dll at Library/ScriptAssemblies/Unity.Collections.PerformanceTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.Tests.dll at Library/ScriptAssemblies/Unity.Collections.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.Tests.Playmode.dll at Library/ScriptAssemblies/Unity.Collections.Tests.Playmode.dll not valid. Loading of assembly skipped.
+Assembly Unity.InputSystem.IntegrationTests.dll at Library/ScriptAssemblies/Unity.InputSystem.IntegrationTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Mathematics.Tests.dll at Library/ScriptAssemblies/Unity.Mathematics.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Multiplayer.Center.Editor.Tests.dll at Library/ScriptAssemblies/Unity.Multiplayer.Center.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Multiplayer.Center.Tests.dll at Library/ScriptAssemblies/Unity.Multiplayer.Center.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Nuget.Mono-Cecil.dll at Library/ScriptAssemblies/Unity.Nuget.Mono-Cecil.dll not valid. Loading of assembly skipped.
+Assembly Unity.PathTracing.Editor.Tests.dll at Library/ScriptAssemblies/Unity.PathTracing.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.PathTracing.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.PathTracing.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Core.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Core.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Core.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Core.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Universal.Config.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Config.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Universal.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Universal.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Searcher.EditorTests.dll at Library/ScriptAssemblies/Unity.Searcher.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.ShaderGraph.Editor.Tests.dll at Library/ScriptAssemblies/Unity.ShaderGraph.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.TextMeshPro.Editor.Tests.dll at Library/ScriptAssemblies/Unity.TextMeshPro.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.TextMeshPro.Tests.dll at Library/ScriptAssemblies/Unity.TextMeshPro.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.UnifiedRayTracing.Editor.Tests.dll at Library/ScriptAssemblies/Unity.UnifiedRayTracing.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly UnityEditor.UI.Common.Tests.dll at Library/ScriptAssemblies/UnityEditor.UI.Common.Tests.dll not valid. Loading of assembly skipped.
+Assembly UnityEditor.UI.EditorTests.dll at Library/ScriptAssemblies/UnityEditor.UI.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly UnityEngine.UI.Tests.dll at Library/ScriptAssemblies/UnityEngine.UI.Tests.dll not valid. Loading of assembly skipped.
+Native extension for iOS target not found
+Native extension for OSXStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.685 seconds
+Domain Reload Profiling: 1496ms
+	BeginReloadAssembly (231ms)
+		DisableScriptedObjects (15ms)
+		CreateAndSetChildDomain (71ms)
+	RebuildCommonClasses (30ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (102ms)
+	LoadAllAssembliesAndSetupDomain (434ms)
+		LoadAssemblies (314ms)
+		AnalyzeDomain (199ms)
+			TypeCache.Refresh (14ms)
+			BuildScriptInfoCaches (172ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (686ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (18ms)
+			BeforeProcessingInitializeOnLoad (121ms)
+			ProcessInitializeOnLoadAttributes (322ms)
+			ProcessInitializeOnLoadMethodAttributes (76ms)
+		AwakeInstancesAfterBackupRestoration (9ms)
+WARNING: Shader Unsupported: 'Universal Render Pipeline/VR/SpatialMapping/Wireframe' - All subshaders removed
+WARNING: Shader Did you use #pragma only_renderers and omit this platform?
+WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 26 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7015 unused Assets / (4.1 MB). Loaded Objects now: 7895.
+Memory consumption went from 183.5 MB to 179.4 MB.
+Total: 14.350042 ms (FindLiveObjects: 0.688750 ms CreateObjectMapping: 0.588875 ms MarkObjects: 9.873208 ms  DeleteObjects: 3.198958 ms)
+
+Prepare: number of updated asset objects reloaded= 0
